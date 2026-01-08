@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOCMENT</title>
+</head>
+<body>
+    <style>
+        section{
+             border:2px solid;
+            width: 50%;
+            margin-left:25%;
+        }
+        h4{
+           text-align: center;
+           background-color: lightgray;
+           padding: 10px; 
+        }
+        ul{
+            color: red;
+            font-weight: bold;
+        }
+        input{
+          width: 250px;
+          padding: 7px;
+          flex-direction: column;
+          margin-top: 5px;
+        }
+        .reg{
+          background-color: rgb(88, 188, 249);   
+          margin-top: 2%;
+          border-radius: 5px;
+         padding: 10px;
+         border-color: aliceblue;
+        }
+        .val{
+          background-color: rgb(88, 188, 249);   
+          margin-bottom:8px;
+          margin-top:8px;
+          border-radius: 5px;
+          background-color:rgb(37, 143, 37);
+           padding: 10px;
+            border-color: aliceblue;
+        }
+        .ann{
+          background-color: rgb(88, 188, 249);   
+          margin-bottom:8px;
+          margin-top:8px;
+          border-radius: 5px;
+          background-color: rgb(243, 37, 37);
+           padding: 10px;
+            border-color: aliceblue;
+        }
+        .lal{
+            background-color: lightgrey;
+        }
+    </style>
+    <section>
+        <h4>Création de votre compte étudiant</h4>
+        <ul>
+            <li>
+                <label for="champs">Tous les champs sont obligatoires</label>
+            </li>
+            <li>
+                <label for="mot de pass">Le mot de pass doit contenir 8 caractères minimum avec un mélange de chiffre et de lttres</label>
+            </li>
+        </ul>
+        <fieldset>
+                <!-- <div class="form-row">pour aligner -->
+                    <label for="identifiant">Type d'identifiant:</label>
+                    <input type="text" id="indentifiant" placeholder="Selectionner le type d'identifiant">
+                </div>
+            </div>
+             <div class="form-row" class="lal">
+                    <label  for="identifiant:">Votre identifiant:</label>
+                    <input  type="text" id="indentifiant" placeholder="Voter identifiant">
+                </div>
+                 <div class="form-row">
+                    <label for="identifiant:">Nom:</label>
+                    <input type="text" id="indentifiant" placeholder="Nom de famille">
+                </div>
+                 <div class="form-row" class="lal">
+                    <label for="identifiant:">Prénoms:</label>
+                    <input type="text" id="indentifiant" placeholder="Prénom">
+                </div>
+                 <div class="form-row">
+                    <label for="identifiant:">Mot de pass:</label>
+                    <input type="text" id="indentifiant" placeholder="Créer un mot de passe pour la connection à">
+                </div>
+                 <div class="form-row" class="lal">
+                    <label for="identifiant:">Confirmation de mot de pass:</label>
+                    <input  type="text" id="indentifiant" placeholder="Confimer votre mot de passe">
+                </div>
+                 <div class="form-row">
+                    <label for="identifiant:">E-mail Personnel:</label>
+                    <input type="text" id="indentifiant" placeholder="E-mail personnel">
+                </div>
+                 <div class="form-row" class="lal">
+                    <label for="identifiant:">Captcha:</label>
+                    <input type="text" id="indentifiant" placeholder="Saisisser les caractéres ci-dessous">
+                </div>
+                <div>
+                    <button  class="reg">Régénérer</button>
+                </div>
+        </fieldset>
+        <div class="form-row">
+            <button class="val">Valider</button>
+            <button class="ann">Annuler</button>
+        </div>
+    </section> 
+</body>
+</html>
